@@ -91,7 +91,8 @@ const newReview = {
   name: document.getElementById("review-name").value,
   menu_item: document.getElementById("review-item").value,
   rating: Number(document.getElementById("review-rating").value),
-  comment: document.getElementById("review-comment").value
+  comment: document.getElementById("review-comment").value,
+  visit_date: document.getElementById("review-date").value
 };
 console.log(newReview);
 
@@ -120,3 +121,6 @@ if (response.ok) {
 
 
 });
+
+
+
